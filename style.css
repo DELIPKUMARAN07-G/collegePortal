@@ -1,0 +1,275 @@
+/* ==========================================
+   ABC COLLEGE PORTAL
+   Complete CSS Styling
+   Theme: Minimal Blue + Soft Teal
+========================================== */
+
+/* 1. GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7f9fc;
+    color: #344256;
+    line-height: 1.6;
+}
+
+/* 2. HEADER */
+header {
+    background-color: #ffffff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 12px rgba(30, 50, 80, 0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    color: #345b7e;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* 3. NAVIGATION */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #526477;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #4a9a9b;
+}
+
+/* 4. HOME / HERO SECTION */
+.hero {
+    background: linear-gradient(120deg, #e8f1f8, #e5f3f1);
+    color: #344e67;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #607589;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero a {
+    display: inline-block;
+    margin-top: 28px;
+    background-color: #5c9293;
+    color: #ffffff;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero a:hover {
+    background-color: #477a7b;
+    transform: translateY(-2px);
+}
+
+/* 5. COMMON SECTION STYLING */
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #345b7e;
+    font-size: 28px;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+/* 6. ABOUT SECTION */
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #68798a;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* 7. CARD CONTAINER */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* 8. DEPARTMENT / FACULTY / COURSE CARDS */
+.card {
+    background-color: #ffffff;
+    padding: 30px 22px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e9eef3;
+    box-shadow: 0 4px 15px rgba(40, 65, 90, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(40, 65, 90, 0.10);
+}
+
+.card h3 {
+    color: #4c8587;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #718092;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 9. ANNOUNCEMENTS SECTION */
+.announcement {
+    background-color: #ffffff;
+    padding: 22px 25px;
+    margin-bottom: 18px;
+    border-left: 4px solid #79aaa5;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(40, 65, 90, 0.04);
+    transition: transform 0.3s ease;
+}
+
+.announcement:hover {
+    transform: translateX(4px);
+}
+
+.announcement h3 {
+    color: #345b7e;
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.announcement p {
+    color: #718092;
+    font-size: 14px;
+}
+
+/* 10. CONTACT SECTION */
+.contact {
+    background-color: #edf3f7;
+    text-align: center;
+    color: #68798a;
+    line-height: 2.2;
+}
+
+.contact .section-title {
+    margin-bottom: 20px;
+}
+
+/* 11. FOOTER */
+footer {
+    background-color: #344e67;
+    color: #eaf0f5;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* 12. RESPONSIVE DESIGN - TABLETS */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+}
+
+/* 13. RESPONSIVE DESIGN - MOBILE */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 10px 14px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 25px 18px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+}
+
+/* 14. TEXT SELECTION */
+::selection {
+    background-color: #cce5e2;
+    color: #344e67;
+}
